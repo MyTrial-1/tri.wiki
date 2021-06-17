@@ -1,4 +1,4 @@
-# Atime Software Inc.
+# Mobile App Development
 
 ![Atimi Logo](https://www.atimi.com/wp-content/uploads/2018/06/logo.png)"Atimi software development has become one of the leading brands in the mobile app industry. The Atimi software developers offer a wide range of services from web-based apps to business to consumer apps and more. "Atimi application development boasts the industry's most talented teams that deliver cutting-edge technology backed by industry-tested systems. Atimi software developers are committed to delivering the best app experiences for clients worldwide," according to their official website.
 
